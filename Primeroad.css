@@ -1,0 +1,109 @@
+.cabecera{
+    color:#B8B3B1;
+    font-size: 21px;
+    background-color: #716361;
+}
+.portada{
+    color: #B8B3B1;
+    background-image: url(imagenes/Fotofondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 272px;
+    font-weight: bold;
+
+}
+
+.portada spam {
+    color: #362F32;
+    display: block;
+    text-align: center; 
+    transform: translate(3%, 198%); 
+    font-size: 43px;
+    font-weight: bold;
+
+}
+.Bio{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.Bio img{
+    margin-left: 178px;
+}
+.biografia{
+    text-align: right;
+    max-width: 611px;
+}
+/*cita literaria*/
+.frase{
+    font-size: 22px;
+    background-color: #B8B3B1;
+    text-align: center;
+    padding: 22px;
+}
+/*Estilo*/
+.estilo h2{
+    text-align: center;
+    font-size: 28px; /*Tamaño del título*/
+    margin-bottom: 20px; /*Espacio del titulo*/
+}
+.contenedor-imagenes{
+    display: flex; /*Poner las imágenes en línea*/
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 900px; /*el espacio entre las imagenes*/
+}
+.imagen-izquierda, .imagen-derecha{
+    text-align: center;
+    max-width: 600px;
+}
+.imagen-derecha img{
+    width: 273px;
+}
+/*Etapas*/
+.etapa-contenedor {
+    display: flex; /* Coloca la imagen y el texto en la misma línea */
+    align-items: center; /* Alinea verticalmente */
+    justify-content: space-between; /* Mantener separación entre imagen y texto */
+}
+
+/* 🔹 Texto de las etapas a la izquierda */
+.texto-etapa {
+    width: 800px; /* Hace que el texto ocupe más espacio */
+    padding: 20px; /* Espaciado para que no esté pegado a la imagen */
+    margin: 45px;
+}
+
+/* 🔹 Imagen al lateral derecho */
+.imagen-etapa {
+    width: 40%; /* Ajusta el tamaño de la imagen */
+    display: flex; /* Usa flexbox para controlar la posición */
+    justify-content: flex-end; /* Alinea la imagen a la derecha */
+}
+
+.imagen-etapa img {
+    width: 290px; /* Ancho*/
+    height: 530px; /* Altura */
+    object-fit: cover; /* Evita distorsiones */
+
+    margin-left: 400px;
+    margin-right: 45px;
+}
+
+/*Video*/
+.Video{
+    width: 250px;
+    align-items: center;
+    padding-left: 470px;
+}
+/*
+Colores:
+negro #362F32
+violeta #5D4459
+marron grisaceo #716361
+gris #B8B3B1
+verde #586144
+*/
